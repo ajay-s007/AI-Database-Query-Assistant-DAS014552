@@ -60,4 +60,16 @@ Conclusion
 
 This project demonstrates how NLP and Machine Learning can be combined with SQL to make database interaction easier using natural language.
 
-Developed as part of Task AI-SD-006.
+
+## Internship Task Link
+
+Platform: FreeInternships.in
+
+Task Name: AI Database Query Assistant
+
+Task ID: AI-SD-006
+
+Student Code: DAS014552
+
+Task URL:https://www.freeinternships.in/ai-data-science-internship/online-ai-data-science-internship-database-query-assistant-ai-sd-006.php
+
